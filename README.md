@@ -1,4 +1,4 @@
 # Лабораторная работа № 2
 # Тема: Изучение базовых приемов работы с классами
 ## Вариант задачи № 13
-https://github.com/Billynill/OOP2/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202025-09-30%20%D0%B2%2016.10.00.png
+![](https://github.com/Billynill/OOP2/blob/main/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202025-09-30%20%D0%B2%2016.10.00.png)
