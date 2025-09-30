@@ -1,0 +1,15 @@
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/binary_lib.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/demo.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/tests_bin.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/OOP2.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/test.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/edit_cache.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/CMakeFiles/rebuild_cache.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/CMakeFiles/test.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/CMakeFiles/edit_cache.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/CMakeFiles/rebuild_cache.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/googletest/CMakeFiles/test.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/googletest/CMakeFiles/edit_cache.dir
+/Users/rustam/Desktop/Учеба/OOP2/build/_deps/googletest-build/googletest/CMakeFiles/rebuild_cache.dir
