@@ -56,6 +56,14 @@ Binary::Binary(const Binary& other) : size_(other.size_) {
     }
 }
 
+Binary Binary::addAssign(const Binary& other) const {
+    return add(other);
+}
+
+Binary Binary::subAssign(const Binary& other) const {
+    return sub(other);
+}
+
 Binary::~Binary() {
     delete[] bits;
 }

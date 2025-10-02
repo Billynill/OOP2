@@ -33,11 +33,15 @@ public:
     Binary add(const Binary& other) const;
     Binary sub(const Binary& other) const;
 
+    Binary addAssign(const Binary& other) const;
+    Binary subAssign(const Binary& other) const;
+
     bool equals(const Binary& other) const;
     bool lessThan(const Binary& other) const;
     bool greaterThan(const Binary& other) const;
 };
 
 #endif // OOP2_BINARY_HPP
+
 
 
